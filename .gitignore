@@ -1,0 +1,24 @@
+**/.vitepress/dist
+**/.vitepress/cache
+node_modules
+.wrangler
+*.log*
+.nitro
+.cache
+.output
+.env
+dist
+.eslintcache
+docs/.vitepress/.temp
+result
+docs/recently-removed.md
+docs/.vitepress/new-sites.json
+docs/public/single-page.md
+package-lock.json
+__pycache__/
+*.pyc
+
+# Free Local Media Heck Yeah app
+app/node_modules
+app/tools
+app/selftest-out
