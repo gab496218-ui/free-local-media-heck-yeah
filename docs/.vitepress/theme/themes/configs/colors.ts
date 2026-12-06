@@ -7,6 +7,14 @@ export const normalizeColorName = (colorName: string): string =>
   colorName.replaceAll(/-/g, ' ').charAt(0).toUpperCase() +
   colorName.slice(1).replaceAll(/-/g, ' ')
 
+// The app's own theme: plain title, no glow behind the logo
+const plainHome = {
+  heroNameColor: 'var(--vp-c-text-1)',
+  heroNameBackground: 'none',
+  heroImageBackground: 'none',
+  heroImageFilter: 'none'
+}
+
 export const generateThemeFromColor = (colorName: ColorNames): Theme => {
   const colorSet = colors[colorName]
 
@@ -76,7 +84,7 @@ export const generateThemeFromColor = (colorName: ColorNames): Theme => {
         selection: {
           bg: colorSet[200]
         },
-        home: {
+        home: colorName === 'tomato' ? plainHome : {
           heroNameColor: 'transparent',
           heroNameBackground:
             '-webkit-linear-gradient(120deg, #c4b5fd 30%, #7bc5e4)',
@@ -143,7 +151,7 @@ export const generateThemeFromColor = (colorName: ColorNames): Theme => {
         selection: {
           bg: colorSet[800]
         },
-        home: {
+        home: colorName === 'tomato' ? plainHome : {
           heroNameColor: 'transparent',
           heroNameBackground:
             '-webkit-linear-gradient(120deg, #c4b5fd 30%, #7bc5e4)',

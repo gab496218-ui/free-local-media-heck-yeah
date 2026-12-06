@@ -26,12 +26,12 @@ const STORAGE_KEY_VARS = 'vitepress-theme-vars'
 function resolveThemeName(name?: string | null): string {
   if (name && themeRegistry[name]) return name
   if (name && themeRegistry[`color-${name}`]) return `color-${name}`
-  return new Date().getMonth() === 9 ? 'halloween' : 'color-swarm'
+  return 'color-tomato'
 }
 
 export class ThemeHandler {
   private state = ref<ThemeState>({
-    currentTheme: 'color-swarm',
+    currentTheme: 'color-tomato',
     currentMode: 'light' as DisplayMode,
     theme: null
   })

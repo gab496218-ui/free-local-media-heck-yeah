@@ -6,8 +6,8 @@ html {
   --fmhy-scroll-inset: calc(var(--vp-nav-height) + 16px);
   /* Note icons. Fixed hues so info vs warning stay distinguishable in every
      theme (the brand/custom-block colours get overridden per theme). */
-  --fmhy-note-icon: theme('colors.swarm.500');
-  --fmhy-note-icon-hover: theme('colors.swarm.600');
+  --fmhy-note-icon: theme('colors.tomato.500');
+  --fmhy-note-icon-hover: theme('colors.tomato.600');
   --fmhy-note-icon-warning: theme('colors.carnation.500');
   --fmhy-note-icon-warning-hover: theme('colors.carnation.600');
   --fmhy-c-accent-subtle: color-mix(
@@ -22,10 +22,10 @@ html {
   );
 
   /* Colors: Brand */
-  --vp-c-brand-1: theme('colors.swarm.500');
-  --vp-c-brand-2: theme('colors.swarm.600');
-  --vp-c-brand-3: theme('colors.swarm.800');
-  --vp-c-brand-soft: theme('colors.swarm.400');
+  --vp-c-brand-1: theme('colors.tomato.500');
+  --vp-c-brand-2: theme('colors.tomato.600');
+  --vp-c-brand-3: theme('colors.tomato.800');
+  --vp-c-brand-soft: theme('colors.tomato.400');
 
   /* Colors: Button */
   --vp-button-brand-bg: var(--vp-c-brand-1);
@@ -46,10 +46,10 @@ html {
 
   /* Colors: Custom Block */
   /** Info */
-  --vp-custom-block-info-bg: theme('colors.swarm.100');
-  --vp-custom-block-info-border: theme('colors.swarm.800');
-  --vp-custom-block-info-text: theme('colors.swarm.800');
-  --vp-custom-block-info-text-deep: theme('colors.swarm.900');
+  --vp-custom-block-info-bg: theme('colors.tomato.100');
+  --vp-custom-block-info-border: theme('colors.tomato.800');
+  --vp-custom-block-info-text: theme('colors.tomato.800');
+  --vp-custom-block-info-text-deep: theme('colors.tomato.900');
   /** Tip */
   --vp-custom-block-tip-bg: theme('colors.meadow.100');
   --vp-custom-block-tip-border: theme('colors.meadow.800');
@@ -78,7 +78,7 @@ html {
     transparent
   );
   /* Selection */
-  --vp-c-selection-bg: theme('colors.swarm.200');
+  --vp-c-selection-bg: theme('colors.tomato.200');
   --fmhy-scrollbar-thumb: color-mix(
     in srgb,
     var(--vp-c-text-1) 24%,
@@ -90,14 +90,14 @@ html {
 
 .dark {
   /* Colors: Brand */
-  --vp-c-brand-1: theme('colors.swarm.400');
-  --vp-c-brand-2: theme('colors.swarm.500');
-  --vp-c-brand-3: theme('colors.swarm.700');
-  --vp-c-brand-soft: theme('colors.swarm.300');
+  --vp-c-brand-1: theme('colors.tomato.400');
+  --vp-c-brand-2: theme('colors.tomato.500');
+  --vp-c-brand-3: theme('colors.tomato.700');
+  --vp-c-brand-soft: theme('colors.tomato.300');
 
   /* Note icons: lighter steps for dark backgrounds */
-  --fmhy-note-icon: theme('colors.swarm.400');
-  --fmhy-note-icon-hover: theme('colors.swarm.300');
+  --fmhy-note-icon: theme('colors.tomato.400');
+  --fmhy-note-icon-hover: theme('colors.tomato.300');
   --fmhy-note-icon-warning: theme('colors.carnation.400');
   --fmhy-note-icon-warning-hover: theme('colors.carnation.300');
 
@@ -108,10 +108,10 @@ html {
 
   /* Colors: Custom Block */
   /** Info */
-  --vp-custom-block-info-bg: theme('colors.swarm.950');
-  --vp-custom-block-info-border: theme('colors.swarm.800');
-  --vp-custom-block-info-text: theme('colors.swarm.200');
-  --vp-custom-block-info-text-deep: theme('colors.swarm.200');
+  --vp-custom-block-info-bg: theme('colors.tomato.950');
+  --vp-custom-block-info-border: theme('colors.tomato.800');
+  --vp-custom-block-info-text: theme('colors.tomato.200');
+  --vp-custom-block-info-text-deep: theme('colors.tomato.200');
   /** Tip */
   --vp-custom-block-tip-bg: theme('colors.meadow.950');
   --vp-custom-block-tip-border: theme('colors.meadow.800');
@@ -136,7 +136,7 @@ html {
   /* Scroll-to-match highlight */
   --vp-scroll-match-bg: color-mix(in srgb, var(--vp-c-brand-soft) 38%, black);
   /* Selection */
-  --vp-c-selection-bg: theme('colors.swarm.800');
+  --vp-c-selection-bg: theme('colors.tomato.800');
   --fmhy-scrollbar-thumb: color-mix(
     in srgb,
     var(--vp-c-text-1) 22%,
@@ -362,18 +362,10 @@ html:not(.monolith) .vp-doc .custom-block :not(pre) > code {
  * Component: Home
 */
 :root {
-  --vp-home-hero-name-color: transparent;
-  --vp-home-hero-name-background: -webkit-linear-gradient(
-    120deg,
-    #c4b5fd 30%,
-    #7bc5e4
-  );
+  --vp-home-hero-name-background: none;
+  --vp-home-hero-name-color: var(--vp-c-text-1);
 
-  --vp-home-hero-image-background-image: linear-gradient(
-    -45deg,
-    #c4b5fd 50%,
-    #47caff 50%
-  );
+  --vp-home-hero-image-background-image: none;
   --vp-home-hero-image-filter: blur(44px);
 }
 

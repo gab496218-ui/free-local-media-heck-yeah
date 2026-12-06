@@ -158,7 +158,6 @@ export const feedback = `<a href="/feedback" class="feedback-footer">Made with �
 
 export const socialLinks: DefaultTheme.SocialLink[] = [
   { icon: 'github', link: 'https://github.com/fmhy/edit' },
-  { icon: 'discord', link: '/other/discord' },
   {
     icon: 'reddit',
     link: 'https://reddit.com/r/FREEMEDIAHECKYEAH'
@@ -167,7 +166,6 @@ export const socialLinks: DefaultTheme.SocialLink[] = [
 
 export const nav: DefaultTheme.NavItem[] = [
   { text: '📚 Beginners Guide', link: '/beginners-guide' },
-  { text: '📑 Changelog', link: '/posts/changelog-sites' },
   {
     text: '🛠️ Tools',
     items: [

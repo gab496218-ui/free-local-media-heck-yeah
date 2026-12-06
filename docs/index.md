@@ -1,30 +1,21 @@
 ---
 title: Welcome
 layout: home
-description: The largest collection of free stuff on the internet!
+description: A trimmed FMHY wiki and offline tools that live on your PC.
 
 hero:
-  name: freemediaheckyeah
-  tagline: The largest collection of free stuff on the internet!
-  announcement:
-    title: December Updates ❄️
-    link: /posts/dec-2026
+  name: Free Local Media Heck Yeah!
+  tagline: A trimmed FMHY wiki and offline tools, kept on your PC.
   image:
     src: test.png
     alt: FMHY Icon
   actions:
     - theme: brand
+      text: Local Stuff
+      link: /offline-tools
+    - theme: alt
       text: See Beginners Guide
       link: /beginners-guide
-    - theme: alt
-      text: Posts
-      link: /posts
-    - theme: alt
-      text: Contribute
-      link: /other/contributing
-    - theme: alt
-      text: Discord
-      link: /other/discord
 
 features:
   - title: Adblocking / Privacy
@@ -60,13 +51,6 @@ features:
       Download and play all your favourite games or emulate some old but gold
       ones!
 
-  - title: Reading
-    icon: |
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3ccd93" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-text"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"/><path d="M8 11h8"/><path d="M8 7h6"/><title>Reading</title></svg>
-    link: /reading
-    details:
-      Whether you're a bookworm, otaku or comic book fan, you'll be able to find
-      your favourite pieces of literature here!
 
   - title: Downloading
     icon: |
@@ -76,17 +60,7 @@ features:
       Download all your favourite software, movies, shows, music, games and
       more!
 
-  - title: Torrenting
-    icon: |
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8A6BBE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-magnet"><path d="m12 15 4 4"/><path d="M2.352 10.648a1.205 1.205 0 0 0 0 1.704l2.296 2.296a1.205 1.205 0 0 0 1.704 0l6.029-6.029a1 1 0 1 1 3 3l-6.029 6.029a1.205 1.205 0 0 0 0 1.704l2.296 2.296a1.205 1.205 0 0 0 1.704 0l6.365-6.367A1 1 0 0 0 8.716 4.282z"/><path d="m5 8 4 4"/><title>Torrenting</title></svg>
-    link: /torrenting
-    details: Download your favourite media using the BitTorrent protocol.
 
-  - title: Educational
-    icon: |
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#A8D8B9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-graduation-cap"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/><title>Educational</title></svg>
-    link: /educational
-    details: Educational content for all ages.
 
   - title: Android / iOS
     icon: |
@@ -104,18 +78,7 @@ features:
     link: /linux-macos
     details: The $HOME of Linux and macOS.
 
-  - title: Non-English
-    icon: |
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FB9966" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-languages"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/><title>Non-English</title></svg>
-    link: /non-english
-    details: Content in languages other than English.
 
-  - title: Miscellaneous
-    icon: |
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#DDD23B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-boxes"><path d="M2.97 12.92A2 2 0 0 0 2 14.63v3.24a2 2 0 0 0 .97 1.71l3 1.8a2 2 0 0 0 2.06 0L12 19v-5.5l-5-3-4.03 2.42Z"/><path d="m7 16.5-4.74-2.85"/><path d="m7 16.5 5-3"/><path d="M7 16.5v5.17"/><path d="M12 13.5V19l3.97 2.38a2 2 0 0 0 2.06 0l3-1.8a2 2 0 0 0 .97-1.71v-3.24a2 2 0 0 0-.97-1.71L17 10.5l-5 3Z"/><path d="m17 16.5-5-3"/><path d="m17 16.5 4.74-2.85"/><path d="M17 16.5v5.17"/><path d="M7.97 4.42A2 2 0 0 0 7 6.13v4.37l5 3 5-3V6.13a2 2 0 0 0-.97-1.71l-3-1.8a2 2 0 0 0-2.06 0l-3 1.8Z"/><path d="M12 8 7.26 5.15"/><path d="m12 8 4.74-2.85"/><path d="M12 13.5V8"/><title>Miscellaneous</title></svg>
-    link: /misc
-    details:
-      Various topics like food, travel, news, shopping, fun sites and more!
 ---
 
 <script setup>
