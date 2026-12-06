@@ -4,6 +4,7 @@
   "version": "1.0.0",
   "description": "Offline desktop app for a trimmed FMHY wiki plus offline CyberChef and IT-Tools",
   "main": "main.js",
+  "desktopName": "free-local-media-heck-yeah.desktop",
   "license": "Apache-2.0",
   "scripts": {
     "postinstall": "cd node_modules/electron && node install.js",
