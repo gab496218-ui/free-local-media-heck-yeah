@@ -1,0 +1,24 @@
+{
+  "brand": "Free Local Media Heck Yeah",
+  "tagline": "Free stuff, kept on your PC",
+  "brief": "An offline desktop app with a trimmed FMHY wiki and built-in tools. It should feel fun, independent and self-contained: everything lives on your own PC.",
+  "adjectives": ["offline", "free", "playful", "self-contained"],
+  "criteria": "Says 'local media' at a glance, readable at 16 px, works in one colour, distinct from FMHY's own mark.",
+  "industry": "software",
+  "nav": ["Wiki", "Offline Tools", "GitHub"],
+  "brand_color": "#F2542D",
+  "greyscale": false,
+  "designer": "Claude",
+  "round": 2,
+  "concepts": [
+    {
+      "name": "Saved",
+      "symbol": "kit/flmhy-symbol.svg",
+      "lockup": "kit/flmhy-horizontal.svg",
+      "idea": "A floppy disk whose label is a play button: media you keep.",
+      "rationale": ["The floppy means 'saved on this PC', the play button means 'media'", "Square footprint, clear at 16 px", "Tomato orange stands out from the purple and blue of similar sites"]
+    }
+  ],
+  "recommendation": "Saved: final artwork, colour and icon set are in branding/kit.",
+  "next_steps": ["Use the app icon in the Electron app", "Add the logo to the GitHub README"]
+}

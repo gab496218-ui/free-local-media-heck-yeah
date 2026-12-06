@@ -1,3 +1,5 @@
+<p align="center"><img src="branding/kit/flmhy-stacked-mono-f2542d.svg" width="320" alt="Free Local Media Heck Yeah logo"></p>
+
 # Free Local Media Heck Yeah
 
 A desktop app (Electron) that puts a trimmed copy of the [FMHY](https://fmhy.net) wiki and some fully offline tools on your PC.
@@ -15,6 +17,8 @@ pnpm start
 ```
 
 `pnpm exec electron selftest.js` (in `app/`) loads each page offline, saves screenshots to `app/selftest-out/`, and fails if anything 404s.
+
+Logo files and usage guide: [`branding/`](branding/GUIDELINES.md).
 
 ## Credits
 
